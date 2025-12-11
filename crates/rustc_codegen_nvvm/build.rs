@@ -8,7 +8,7 @@ use std::{
 
 use curl::easy::Easy;
 use tar::Archive;
-use xz::read::XzDecoder;
+use liblzma::read::XzDecoder;
 
 static PREBUILT_LLVM_URL: &str =
     "https://github.com/rust-gpu/rustc_codegen_nvvm-llvm/releases/download/LLVM-7.1.0/";
